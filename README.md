@@ -21,25 +21,23 @@ This project focuses on analyzing sales data using Python to identify business i
 
 ## Project Files
 Python scripts for each analysis task are included in this repository.
-
 ## Data Visualizations
+
 ### Monthly Revenue Analysis
-![Monthly Revenue](monthly_revenue.png)
+![Monthly Revenue](visualizations/visualizations/monthly_revenue.png)
 
 ### Product Revenue Analysis
-![Product Revenue](Product_Revenue.png)
+![Product Revenue](visualizations/visualizations/Product_Revenue.png)
 
 ### Regional Sales Analysis
-![Regional Sales](Region%20Wise%20Sales.png)
+![Regional Sales](visualizations/visualizations/Region%20Wise%20Sales.png)
 
 ### Payment Method Analysis
-![Payment Analysis](payment_method_analysis.png)
+![Payment Analysis](visualizations/visualizations/payment_method_analysis.png)
 
 ### Order Status Analysis
-![Order Status](order_status_analysis.png)
+![Order Status](visualizations/visualizations/order_status_analysis.png)
 
 ### Correlation Heatmap
-![Correlation Heatmap](correlation_heatmap.png)
-
-## Author
+![Correlation Heatmap](visualizations/visualizations/correlation_heatmap.png)
 Shyam Sunder
