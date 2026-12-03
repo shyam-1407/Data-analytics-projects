@@ -39,6 +39,10 @@ The dashboard helps users understand sales performance through KPIs, PivotTables
 - Data Visualization
 - Dashboard Development
 - Business Insights
+- 
+## Dashboard Preview
+
+![Excel Sales Dashboard](Excel_Dashboard.png)
 
 ## Project File
 
