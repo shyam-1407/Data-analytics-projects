@@ -21,6 +21,16 @@ This project focuses on analyzing sales data using Python to identify business i
 
 ## Project Files
 Python scripts for each analysis task are included in this repository.
+## Data Visualizations
+
+### Monthly Sales Analysis
+![Monthly Sales](visualizations/monthly_sales.png)
+
+### Payment Analysis
+![Payment Analysis](visualizations/payment_analysis.png)
+
+### Regional Sales Analysis
+![Regional Analysis](visualizations/regional_sales.png)
 
 ## Author
 Shyam Sunder
