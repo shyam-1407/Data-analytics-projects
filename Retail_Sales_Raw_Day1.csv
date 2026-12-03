@@ -1,0 +1,526 @@
+Order_ID,Order_Date,Customer_ID,Product,Category,Region,City,Quantity,Unit_Price,Unit_Cost,Discount_Percent,Payment_Method,Order_Status
+ORD50001,2025-11-10,CUST1011,Laptop,Electronics,West,Ahmedabad,5,52000,39000,5.0,,Shipped
+ORD50002,2025-09-19,CUST1095,Laptop,Electronics,East,Bhubaneswar,7,52000,39000,15.0,UPI,Cancelled
+ORD50003,2025-12-05,CUST1094,Water Bottle,Accessories,South,Chennai,4,450,220,5.0,Debit Card,Completed
+ORD50004,2025-02-03,CUST1067,Water Bottle,Accessories,East,Patna,4,450,220,5.0,UPI,Completed
+ORD50005,2025-10-04,CUST1085,Water Bottle,Accessories,West,Pune,2,450,220,10.0,,Completed
+ORD50006,2025-10-05,CUST1024,Backpack,Accessories,South,Chennai,7,1800,950,15.0,Debit Card,Cancelled
+ORD50007,2025-09-07,CUST1111,Office Chair,Furniture,North,Chandigarh,4,6500,4200,0.0,Credit Card,Cancelled
+ORD50008,2025-01-28,CUST1057,Backpack,Accessories,South,Bengaluru,3,1800,950,20.0,UPI,Completed
+ORD50009,2025-03-24,CUST1068,Office Chair,Furniture,North,Chandigarh,5,6500,4200,5.0,Net Banking,Completed
+ORD50010,2025-02-05,CUST1038,Office Chair,Furniture,North,Chandigarh,6,6500,4200,10.0,Net Banking,Pending
+ORD50011,2025-04-16,CUST1029,Office Chair,Furniture,West,Ahmedabad,6,6500,4200,5.0,Cash,Returned
+ORD50012,2025-10-18,CUST1095,Mobile,Electronics,West,Ahmedabad,2,18000,12500,15.0,Cash,Completed
+ORD50013,2025-06-17,CUST1061,Office Chair,Furniture,East,Bhubaneswar,2,6500,4200,15.0,UPI,Shipped
+ORD50014,2025-08-27,CUST1057,Mobile,Electronics,North,Chandigarh,1,18000,12500,5.0,Debit Card,Pending
+ORD50015,2025-07-22,CUST1011,Laptop,Electronics,west,Pune,5,52000,39000,10.0,Cash,Shipped
+ORD50016,2025-12-25,CUST1026,Printer,Electronics,East,Kolkata,1,12500,8800,5.0,Debit Card,Shipped
+ORD50017,2025-01-22,CUST1103,Backpack,Accessories,West,Mumbai,1,1800,950,0.0,Net Banking,Cancelled
+ORD50018,2025-07-04,CUST1095,Headphones,Electronics,South,Bengaluru,5,2500,1300,0.0,Cash,Shipped
+ORD50019,2025-03-02,CUST1041,Office Chair,Furniture,South,Hyderabad,3,6500,4200,15.0,UPI,Completed
+ORD50020,2025-09-19,CUST1020,Laptop,Electronics,West,Ahmedabad,6,52000,39000,15.0,Debit Card,Shipped
+ORD50021,2025-06-12,CUST1020,Backpack,Accessories,North,Jaipur,4,1800,950,15.0,Credit Card,Shipped
+ORD50022,2025-12-17,CUST1011,Printer,Electronics,East,Bhubaneswar,5,12500,8800,10.0,UPI,Completed
+ORD50023,2025-09-13,CUST1055,Printer,Electronics,West,Mumbai,3,12500,8800,20.0,Cash,Shipped
+ORD50024,2025-10-15,CUST1054,Backpack,Accessories,South,Bengaluru,6,1800,950,0.0,Credit Card,Cancelled
+ORD50025,2025-06-16,CUST1085,Laptop,Electronics,North,Delhi,4,52000,39000,20.0,Cash,Completed
+ORD50026,2025-06-19,CUST1103,Printer,Electronics,West,Mumbai,5,12500,8800,10.0,Cash,Completed
+ORD50027,2025-08-17,CUST1017,Office Chair,Furniture,East,Bhubaneswar,5,6500,4200,5.0,UPI,Completed
+ORD50028,2025-10-15,CUST1005,Notebook,Stationery,East,Kolkata,1,80,35,15.0,Debit Card,Completed
+ORD50029,2025-02-07,CUST1022,Mobile,Electronics,South,Chennai,5,18000,12500,0.0,Cash,Pending
+ORD50030,2025-06-13,CUST1042,Mobile,Electronics,South,Chennai,7,18000,12500,,Debit Card,Pending
+ORD50031,2025-06-26,CUST1057,Headphones,Electronics,North,Chandigarh,2,2500,1300,20.0,UPI,Completed
+ORD50032,2025-06-11,CUST1113, LAPTOP ,Electronics,South,Hyderabad,4,52000,39000,15.0,Debit Card,Shipped
+ORD50033,2025-05-02,CUST1066,Desk,Furniture,South,Chennai,6,9000,6100,0.0,Net Banking,Returned
+ORD50034,2025-01-04,CUST1108,Office Chair,Furniture,South,Chennai,1,6500,4200,5.0,UPI,Cancelled
+ORD50035,2025-09-03,CUST1015,Printer,Electronics,East,Kolkata,3,12500,8800,0.0,Credit Card,Pending
+ORD50036,2025-04-28,CUST1013,Notebook,Stationery,East,,6,80,35,20.0,Net Banking,Cancelled
+ORD50037,2025-07-22,CUST1066,Backpack,Accessories,North,Jaipur,2,1800,950,0.0,Credit Card,Completed
+ORD50038,2025-03-15,CUST1115,Water Bottle,Accessories,South,Chennai,6,450,220,20.0,Credit Card,Completed
+ORD50039,2025-12-08,CUST1022,Notebook,Stationery,East,Kolkata,7,80,35,0.0,Debit Card,Returned
+ORD50040,2025-02-25,,Laptop,Electronics,South,Hyderabad,4,52000,39000,20.0,Cash,Returned
+ORD50041,2025-07-09,CUST1057,Water Bottle,Accessories,West,Mumbai,2,450,220,20.0,UPI,Completed
+ORD50042,2025-11-20,CUST1012,Pen Pack,Stationery,South,Bengaluru,5,120,55,5.0,Cash,Completed
+ORD50043,2025-03-29,CUST1004,Printer,Electronics,South,Hyderabad,1,12500,8800,20.0,UPI,Returned
+ORD50044,2025-05-15,CUST1072,Water Bottle,Accessories,West,Ahmedabad,2,450,220,15.0,Net Banking,Completed
+ORD50045,2025-10-11,CUST1039,Laptop,Electronics,North,Chandigarh,2,52000,39000,0.0,Debit Card,Returned
+ORD50046,2025-03-05,CUST1028,Desk,Furniture,South,Hyderabad,2,9000,6100,20.0,UPI,Completed
+ORD50047,2025-07-04,,Laptop,Electronics,East,Patna,7,52000,39000,0.0,Cash,Completed
+ORD50048,2025-01-10,CUST1086,Desk,Furniture,South,Hyderabad,2,9000,6100,20.0,Cash,Cancelled
+ORD50049,2025-12-05,CUST1010,Water Bottle,Accessories,North,Jaipur,4,450,220,0.0,Net Banking,Shipped
+ORD50050,2025-04-25,CUST1115,Printer,Electronics,North,Jaipur,4,12500,8800,10.0,Credit Card,Pending
+ORD50051,2025-07-22,CUST1018,Backpack,Accessories,West,Pune,4,1800,950,0.0,Net Banking,Pending
+ORD50052,2025-01-03,CUST1116,Mobile,Electronics,East,Kolkata,1,18000,12500,15.0,Debit Card,Completed
+ORD50053,2025-06-20,CUST1077,Mobile,Electronics,West,Ahmedabad,6,18000,12500,15.0,Net Banking,Shipped
+ORD50054,2025-04-02,CUST1096,Laptop,Electronics,East,Bhubaneswar,1,52000,39000,0.0,Credit Card,Cancelled
+ORD50055,2025-11-13,CUST1091,Printer,Electronics,East,Bhubaneswar,6,12500,8800,10.0,Credit Card,Returned
+ORD50056,2025-02-11,CUST1079,Office Chair,Furniture,North,Chandigarh,3,6500,4200,20.0,Net Banking,Completed
+ORD50057,2025-03-28,CUST1120,Headphones,Electronics,South,Bengaluru,4,2500,1300,0.0,Net Banking,Completed
+ORD50058,2025-06-23,CUST1072,Water Bottle,Accessories,West,Pune,1,450,220,20.0,UPI,Completed
+ORD50059,2025-02-22,CUST1110,Mobile,Electronics,West,Ahmedabad,3,18000,12500,0.0,Debit Card,Returned
+ORD50060,2025-06-16,CUST1014,Mobile,Electronics,North,Jaipur,2,18000,12500,10.0,UPI,Completed
+ORD50061,2025-01-20,CUST1052,Pen Pack,Stationery,North,Jaipur,2,120,55,0.0,Debit Card,Cancelled
+ORD50062,2025-12-26,CUST1061,Notebook,Stationery,West,Ahmedabad,3,80,35,15.0,Net Banking,Completed
+ORD50063,2025-03-08,CUST1107,Pen Pack,Stationery,West,Mumbai,4,120,55,0.0,Credit Card,Shipped
+ORD50064,2025-04-14,CUST1006,Headphones,Electronics,East,Kolkata,4,2500,1300,20.0,Credit Card,Completed
+ORD50065,2025-11-01,CUST1013,Backpack,Accessories,East,Kolkata,7,1800,950,0.0,Debit Card,Completed
+ORD50066,2025-10-20,CUST1109,Backpack,Accessories,East,Kolkata,1,1800,950,20.0,Net Banking,Cancelled
+ORD50067,2025-08-23,CUST1074,Printer,Electronics,West,Ahmedabad,5,12500,8800,15.0,Cash,Pending
+ORD50068,2025-12-19,CUST1103,Mobile,Electronics,West,Ahmedabad,4,18000,12500,0.0,Debit Card,Shipped
+ORD50069,2025-04-08,CUST1008,Pen Pack,Stationery,South,Hyderabad,5,120,55,10.0,Debit Card,Completed
+ORD50070,2025-05-04,CUST1045,Office Chair,Furniture,North,Jaipur,3,6500,4200,10.0,Credit Card,Completed
+ORD50071,2025-09-08,CUST1029,Pen Pack,Stationery,South,Hyderabad,4,120,55,5.0,Cash,Completed
+ORD50072,2025-10-09,CUST1040,Backpack,Accessories,East,Bhubaneswar,7,1800,950,20.0,Debit Card,Shipped
+ORD50073,2025-10-21,CUST1067,Backpack,Accessories,West,Pune,4,1800,950,10.0,Cash,Completed
+ORD50074,2025-01-13,CUST1025,Notebook,Stationery,North,Jaipur,3,80,35,0.0,Cash,Cancelled
+ORD50075,2025-08-13,CUST1077,Desk,Furniture,West,Mumbai,7,9000,6100,0.0,Cash,Returned
+ORD50076,2025-09-22,CUST1017,Pen Pack,Stationery,East,Patna,1,120,55,10.0,Net Banking,Returned
+ORD50077,2025-10-13,CUST1120,Mobile,Electronics,West,Ahmedabad,3,18000,12500,10.0,Net Banking,Shipped
+ORD50078,2025-01-19,CUST1012,Backpack,Accessories,North,Jaipur,2,1800,950,15.0,Cash,Pending
+ORD50079,2025-07-28,CUST1058,Mobile,Electronics,north,Jaipur,1,18000,12500,10.0,Cash,Completed
+ORD50080,2025-07-08,CUST1060,Desk,Furniture,East,Kolkata,6,9000,6100,20.0,Debit Card,Cancelled
+ORD50081,2025-02-12,CUST1087,Mobile,Electronics,West,Mumbai,6,18000,12500,0.0,Debit Card,Cancelled
+ORD50082,2025-03-18,CUST1081,Notebook,Stationery,East,Patna,3,80,35,20.0,Credit Card,Cancelled
+ORD50083,2025-04-09,CUST1096,Pen Pack,Stationery,West,Pune,6,120,55,15.0,Debit Card,Pending
+ORD50084,2025-02-01,CUST1113,Printer,Electronics,South,Chennai,2,12500,8800,20.0,Debit Card,Completed
+ORD50085,2025-07-21,CUST1114,Pen Pack,Stationery,South,Bengaluru,1,120,55,15.0,Credit Card,Completed
+ORD50086,2025-08-26,CUST1119,Pen Pack,Stationery,East,Kolkata,4,120,55,0.0,Cash,Completed
+ORD50087,2025-11-07,CUST1106,Water Bottle,Accessories,West,Pune,3,450,220,0.0,UPI,Completed
+ORD50088,2025-07-18,CUST1002,Mobile,Electronics,South,Hyderabad,5,18000,12500,0.0,Debit Card,Pending
+ORD50089,2025-06-17,CUST1038,Pen Pack,Stationery,West,,4,120,55,0.0,UPI,Returned
+ORD50090,2025-07-18,CUST1014,Printer,Electronics,East,Bhubaneswar,7,12500,8800,15.0,Net Banking,Cancelled
+ORD50091,2025-11-02,CUST1006,Laptop,Electronics,West,Mumbai,5,52000,39000,0.0,Cash,Cancelled
+ORD50092,2025-08-16,CUST1011,Backpack,Accessories,North,Chandigarh,5,1800,950,0.0,Net Banking,Pending
+ORD50093,2025-02-22,CUST1103,Water Bottle,Accessories,North,Chandigarh,2,450,220,0.0,Net Banking,Shipped
+ORD50094,2025-11-28,CUST1005,Mobile,Electronics,North,Delhi,7,18000,12500,0.0,UPI,Pending
+ORD50095,2025-10-20,CUST1116,Mobile,Electronics,North,Delhi,6,18000,12500,10.0,Credit Card,Returned
+ORD50096,2025-12-20,CUST1112,Water Bottle,Accessories,North,Delhi,1,450,220,15.0,Cash,Cancelled
+ORD50097,2025-01-15,CUST1055,Water Bottle,Accessories,East,Kolkata,6,450,220,20.0,UPI,Shipped
+ORD50098,2025-07-20,CUST1076,Mobile,Electronics,East,Kolkata,4,18000,12500,10.0,Net Banking,Cancelled
+ORD50099,2025-03-12,CUST1002,Office Chair,Furniture,North,Delhi,6,6500,4200,15.0,UPI,Completed
+ORD50100,2025-07-05,CUST1007,Pen Pack,Stationery,East,Kolkata,7,120,55,15.0,Cash,Pending
+ORD50101,2025-09-16,CUST1050,Laptop,Electronics,North,Delhi,2,52000,39000,20.0,Credit Card,Shipped
+ORD50102,2025-08-05,CUST1056,Laptop,Electronics,West,Pune,2,52000,39000,5.0,Cash,Returned
+ORD50103,2025-02-22,CUST1030,Headphones,Electronics,East,Patna,7,2500,1300,10.0,Debit Card,Shipped
+ORD50104,2025-04-04,CUST1078,Printer,Electronics,South,Chennai,5,12500,8800,10.0,Net Banking,Pending
+ORD50105,2025-05-28,CUST1110,Mobile,Electronics,North,Jaipur,4,18000,12500,10.0,UPI,Pending
+ORD50106,2025-02-04,CUST1037,Mobile,Electronics,West,Pune,1,18000,12500,20.0,Debit Card,Completed
+ORD50107,2025-05-31,CUST1019,Pen Pack,Stationery,East,Bhubaneswar,3,120,55,10.0,Net Banking,Returned
+ORD50108,2025-12-02,CUST1005,Headphones,Electronics,West,Mumbai,5,2500,1300,10.0,Debit Card,Completed
+ORD50109,2025-07-28,CUST1043,Office Chair,Furniture,South,Chennai,2,6500,4200,0.0,Debit Card,Completed
+ORD50110,2025-08-14,CUST1038,Pen Pack,Stationery,East,Kolkata,5,120,55,10.0,Cash,Pending
+ORD50111,2025-08-17,CUST1064,Printer,Electronics,East,Bhubaneswar,2,12500,8800,5.0,Net Banking,Shipped
+ORD50112,2025-02-16,CUST1111,Desk,Furniture,West,Ahmedabad,6,9000,6100,10.0,Debit Card,Returned
+ORD50113,2025-04-25,CUST1063,Pen Pack,Stationery,East,Patna,2,120,55,15.0,Credit Card,Completed
+ORD50114,2025-11-14,CUST1102,Office Chair,Furniture,North,Chandigarh,1,6500,4200,0.0,UPI,Completed
+ORD50115,2025-03-05,CUST1088,Laptop,Electronics,South,Hyderabad,4,52000,39000,5.0,UPI,Shipped
+ORD50116,2025-09-15,CUST1103,Pen Pack,Stationery,West,Pune,1,120,55,5.0,Credit Card,Cancelled
+ORD50117,2025-02-13,CUST1061,Pen Pack,Stationery,North,Jaipur,2,120,55,10.0,Debit Card,Pending
+ORD50118,2025-06-04,CUST1038,Backpack,Accessories,North,Chandigarh,7,1800,950,5.0,Cash,Cancelled
+ORD50119,2025-08-22,CUST1041,Mobile,Electronics,East,Kolkata,6,18000,12500,5.0,Cash,Returned
+ORD50120,2025-09-17,CUST1020,Headphones,Electronics,West,Pune,4,2500,1300,5.0,Net Banking,Completed
+ORD50121,2025-11-03,CUST1097,Backpack,Accessories,West,Ahmedabad,7,1800,950,10.0,Cash,Completed
+ORD50122,2025-04-30,CUST1010,Mobile,Electronics,East,Patna,4,18000,12500,20.0,Cash,Completed
+ORD50123,2025-02-24,CUST1037,Laptop,Electronics,South,Hyderabad,4,52000,39000,5.0,Credit Card,Returned
+ORD50124,2025-03-12,CUST1036,Backpack,Accessories,West,Mumbai,1,1800,950,10.0,Debit Card,Completed
+ORD50125,2025-01-31,CUST1033,Backpack,Accessories,East,Kolkata,6,1800,950,5.0,Net Banking,Completed
+ORD50126,2025-05-29,CUST1081,Water Bottle,Accessories,West,Ahmedabad,5,450,220,10.0,Cash,Pending
+ORD50127,2025-07-16,CUST1106,Notebook,Stationery,North,Jaipur,6,80,35,5.0,Net Banking,Cancelled
+ORD50128,2025-09-09,CUST1103,Water Bottle,Accessories,South,Chennai,4,450,220,10.0,Debit Card,Cancelled
+ORD50129,2025-11-07,CUST1047,Office Chair,Furniture,West,Pune,3,6500,4200,10.0,Debit Card,Completed
+ORD50130,2025-01-09,CUST1048,Office Chair,Furniture,West,Ahmedabad,4,6500,4200,10.0,Net Banking,Completed
+ORD50131,2025-05-04,CUST1038,Notebook,Stationery,East,Kolkata,3,80,35,0.0,Credit Card,Completed
+ORD50132,2025-06-03,CUST1037,Laptop,Electronics,East,Kolkata,7,52000,39000,15.0,Debit Card,Shipped
+ORD50133,2025-09-14,CUST1064,Desk,Furniture,North,Jaipur,3,9000,6100,0.0,Cash,Completed
+ORD50134,2025-12-26,CUST1092,Backpack,Accessories,West,Pune,5,1800,950,20.0,Net Banking,Shipped
+ORD50135,2025-10-13,CUST1056,Desk,Furniture,East,Patna,2,9000,6100,20.0,UPI,Pending
+ORD50136,2025-08-26,CUST1067, MOBILE ,Electronics,East,Patna,6,18000,12500,15.0,Cash,Shipped
+ORD50137,2025-04-16,CUST1099,Office Chair,Furniture,West,Ahmedabad,1,6500,4200,20.0,Net Banking,Completed
+ORD50138,2025-04-19,CUST1005, PEN PACK ,Stationery,East,Bhubaneswar,3,120,55,0.0,Cash,Completed
+ORD50139,2025-06-19,CUST1040,Backpack,Accessories,South,Bengaluru,7,1800,950,20.0,Credit Card,Returned
+ORD50140,2025-03-23,CUST1067,Office Chair,Furniture,North,Jaipur,6,6500,4200,10.0,Net Banking,Completed
+ORD50141,2025-01-14,CUST1007,Headphones,Electronics,West,Pune,4,2500,1300,15.0,Net Banking,Completed
+ORD50142,2025-10-06,CUST1086,Laptop,Electronics,South,Chennai,1,52000,39000,20.0,Cash,Pending
+ORD50143,2025-10-20,CUST1046,Laptop,Electronics,West,Mumbai,6,52000,39000,15.0,Net Banking,Completed
+ORD50144,2025-06-11,CUST1001,Headphones,Electronics,North,Chandigarh,5,2500,1300,0.0,Debit Card,Returned
+ORD50145,2025-05-27,CUST1084,Headphones,Electronics,East,Patna,4,2500,1300,0.0,Cash,Cancelled
+ORD50146,2025-07-11,CUST1042,Notebook,Stationery,south,Bengaluru,2,80,35,5.0,Net Banking,Cancelled
+ORD50147,2025-05-25,CUST1014,Backpack,Accessories,South,Hyderabad,5,1800,950,10.0,Debit Card,Shipped
+ORD50148,2025-09-04,CUST1042,Water Bottle,Accessories,West,Pune,2,450,220,15.0,Cash,Completed
+ORD50149,2025-04-19,CUST1094,Office Chair,Furniture,West,Pune,4,6500,4200,20.0,,Pending
+ORD50150,2025-11-09,CUST1085,Mobile,Electronics,North,Chandigarh,5,18000,12500,0.0,Debit Card,Returned
+ORD50151,2025-07-01,CUST1042,Laptop,Electronics,South,Hyderabad,4,52000,39000,20.0,UPI,Completed
+ORD50152,2025-07-22,CUST1003,Printer,Electronics,North,Delhi,1,12500,8800,5.0,Debit Card,Completed
+ORD50153,2025-06-03,CUST1107,Backpack,Accessories,East,Patna,7,1800,950,5.0,Net Banking,Shipped
+ORD50154,2025-05-07,CUST1108,Pen Pack,Stationery,East,Bhubaneswar,4,120,55,20.0,Credit Card,Completed
+ORD50155,2025-07-13,CUST1119,Desk,Furniture,South,Bengaluru,7,9000,6100,20.0,Credit Card,Completed
+ORD50156,2025-11-08,CUST1029,Desk,Furniture,East,Kolkata,5,9000,6100,0.0,Credit Card,Completed
+ORD50157,2025-04-14,CUST1008,Mobile,Electronics,North,Jaipur,3,18000,12500,20.0,Credit Card,Completed
+ORD50158,2025-11-11,CUST1058,Pen Pack,Stationery,East,Patna,6,120,55,10.0,Net Banking,Shipped
+ORD50159,2025-11-26,CUST1033,Desk,Furniture,East,Patna,2,9000,6100,15.0,Debit Card,Pending
+ORD50160,2025-06-05,CUST1079,Mobile,Electronics,North,Delhi,4,18000,12500,0.0,Net Banking,Completed
+ORD50161,2025-01-14,CUST1113,Pen Pack,Stationery,East,Patna,7,120,55,5.0,Cash,Completed
+ORD50162,2025-07-28,CUST1008,Mobile,Electronics,South,Bengaluru,1,18000,12500,0.0,Debit Card,Completed
+ORD50163,2025-01-19,CUST1103,Headphones,Electronics,East,Kolkata,6,2500,1300,0.0,Cash,Completed
+ORD50164,2025-06-13,CUST1025,Printer,Electronics,West,Ahmedabad,1,12500,8800,20.0,Credit Card,Pending
+ORD50165,2025-01-01,CUST1035,Office Chair,Furniture,South,Hyderabad,2,6500,4200,5.0,Debit Card,Completed
+ORD50166,2025-04-11,CUST1059,Water Bottle,Accessories,North,Delhi,1,450,220,0.0,Credit Card,Shipped
+ORD50167,2025-11-04,CUST1064,Office Chair,Furniture,South,Hyderabad,4,6500,4200,15.0,Credit Card,Shipped
+ORD50168,2025-11-12,CUST1082,Printer,Electronics,East,,2,12500,8800,20.0,Credit Card,Shipped
+ORD50169,2025-01-18,CUST1060,Pen Pack,Stationery,South,Chennai,2,120,55,20.0,Net Banking,Shipped
+ORD50170,2025-04-27,CUST1017,Pen Pack,Stationery,North,Delhi,2,120,55,10.0,Net Banking,Completed
+ORD50171,2025-01-12,CUST1019,Laptop,Electronics,North,Delhi,7,52000,39000,0.0,Cash,Cancelled
+ORD50172,2025-03-26,CUST1071,Notebook,Stationery,South,Bengaluru,2,80,35,0.0,Net Banking,Shipped
+ORD50173,2025-08-14,CUST1055,Office Chair,Furniture,North,Delhi,2,6500,4200,20.0,Net Banking,Shipped
+ORD50174,2025-04-01,CUST1111,Pen Pack,Stationery,West,Pune,6,120,55,0.0,Debit Card,Completed
+ORD50175,2025-05-12,CUST1089,Backpack,Accessories,East,Patna,7,1800,950,20.0,UPI,Completed
+ORD50176,2025-04-19,CUST1026,Printer,Electronics,East,Bhubaneswar,6,12500,8800,0.0,Debit Card,Pending
+ORD50177,2025-01-11,CUST1089,Notebook,Stationery,South,Chennai,6,80,35,0.0,Credit Card,Returned
+ORD50178,2025-11-05,CUST1085,Laptop,Electronics,East,Kolkata,2,52000,39000,10.0,Cash,Cancelled
+ORD50179,2025-08-05,CUST1029,Water Bottle,Accessories,South,Hyderabad,1,450,220,20.0,Cash,Completed
+ORD50180,2025-10-17,CUST1061,Mobile,Electronics,East,Kolkata,5,18000,12500,0.0,Net Banking,Completed
+ORD50181,2025-12-29,CUST1070,Headphones,Electronics,North,Jaipur,7,2500,1300,0.0,Credit Card,Shipped
+ORD50182,2025-06-01,CUST1065, MOBILE ,Electronics,East,Kolkata,7,18000,12500,0.0,Cash,Returned
+ORD50183,2025-08-06,CUST1016,Mobile,Electronics,South,Hyderabad,6,18000,12500,0.0,Credit Card,Shipped
+ORD50184,2025-01-19,CUST1072,Notebook,Stationery,West,Mumbai,6,80,35,0.0,Credit Card,Completed
+ORD50185,2025-08-11,CUST1023,Water Bottle,Accessories,West,Pune,6,450,220,0.0,Debit Card,Pending
+ORD50186,2025-10-06,CUST1069,Printer,Electronics,West,Mumbai,5,12500,8800,10.0,Cash,Cancelled
+ORD50187,2025-07-07,CUST1114,Pen Pack,Stationery,West,Mumbai,2,120,55,5.0,UPI,Returned
+ORD50188,2025-12-09,CUST1012,Pen Pack,Stationery,South,Bengaluru,4,120,55,5.0,Net Banking,Completed
+ORD50189,2025-02-24,CUST1044,Notebook,Stationery,South,Bengaluru,2,80,35,15.0,Credit Card,Shipped
+ORD50190,2025-12-25,CUST1110, MOBILE ,Electronics,East,Kolkata,2,18000,12500,20.0,Credit Card,Returned
+ORD50191,2025-11-17,CUST1078,Printer,Electronics,South,Chennai,7,12500,8800,15.0,Debit Card,Pending
+ORD50192,2025-07-14,CUST1094,Desk,Furniture,North,Chandigarh,6,9000,6100,10.0,Debit Card,Cancelled
+ORD50193,2025-11-12,CUST1104,Office Chair,Furniture,North,Chandigarh,6,6500,4200,20.0,Debit Card,Pending
+ORD50194,2025-06-16,CUST1003,Laptop,Electronics,North,Delhi,2,52000,39000,5.0,Net Banking,Cancelled
+ORD50195,2025-11-20,CUST1076,Backpack,Accessories,South,Chennai,6,1800,950,15.0,Cash,Returned
+ORD50196,2025-05-21,CUST1050,Printer,Electronics,South,Hyderabad,5,12500,8800,10.0,Cash,Pending
+ORD50197,2025-03-13,CUST1041,Desk,Furniture,West,Pune,4,9000,6100,5.0,Credit Card,Completed
+ORD50198,2025-04-23,CUST1083,Printer,Electronics,West,Mumbai,1,12500,8800,0.0,Credit Card,Completed
+ORD50199,2025-02-06,CUST1057,Laptop,Electronics,West,Ahmedabad,6,52000,39000,0.0,Debit Card,Completed
+ORD50200,2025-12-23,CUST1023,Water Bottle,Accessories,South,Chennai,2,450,220,5.0,Debit Card,Completed
+ORD50201,2025-01-17,CUST1002,Laptop,Electronics,South,Chennai,4,52000,39000,0.0,UPI,Completed
+ORD50202,2025-11-19,CUST1014,Backpack,Accessories,North,Delhi,5,1800,950,15.0,Credit Card,Shipped
+ORD50203,2025-11-16,CUST1093,Mobile,Electronics,South,Bengaluru,3,18000,12500,15.0,UPI,Completed
+ORD50204,2025-08-03,CUST1009,Backpack,Accessories,East,Bhubaneswar,7,1800,950,5.0,UPI,Returned
+ORD50205,2025-02-05,CUST1098,Backpack,Accessories,South,Bengaluru,2,1800,950,10.0,Cash,Completed
+ORD50206,2025-01-30,CUST1031,Notebook,Stationery,South,Chennai,4,80,35,10.0,UPI,Completed
+ORD50207,2025-09-26,CUST1089,Mobile,Electronics,West,Mumbai,3,18000,12500,10.0,Net Banking,Shipped
+ORD50208,2025-01-12,CUST1093,Printer,Electronics,West,Mumbai,3,12500,8800,0.0,Credit Card,Cancelled
+ORD50209,2025-11-24,CUST1088,Notebook,Stationery,west,Mumbai,3,80,35,0.0,Credit Card,Completed
+ORD50210,2025-08-26,CUST1050,Headphones,Electronics,North,Delhi,6,2500,1300,10.0,Debit Card,Completed
+ORD50211,2025-11-07,CUST1069,Mobile,Electronics,North,Chandigarh,7,18000,12500,15.0,Cash,Completed
+ORD50212,2025-05-02,CUST1030,Printer,Electronics,East,Kolkata,4,12500,8800,15.0,UPI,Completed
+ORD50213,2025-10-11,CUST1040,Laptop,Electronics,West,Pune,1,52000,39000,20.0,Credit Card,Completed
+ORD50214,2025-10-29,CUST1053,Office Chair,Furniture,South,Chennai,4,6500,4200,5.0,UPI,Shipped
+ORD50215,2025-06-25,CUST1101,Printer,Electronics,North,Chandigarh,2,12500,8800,20.0,UPI,Completed
+ORD50216,2025-03-02,CUST1031, MOBILE ,Electronics,South,Bengaluru,4,18000,12500,20.0,UPI,Completed
+ORD50217,2025-04-28,CUST1110,Printer,Electronics,North,Jaipur,2,12500,8800,20.0,UPI,Completed
+ORD50218,2025-08-30,CUST1023,Office Chair,Furniture,west,Ahmedabad,3,6500,4200,10.0,Net Banking,Shipped
+ORD50219,2025-06-21,CUST1101,Mobile,Electronics,West,Mumbai,6,18000,12500,15.0,Net Banking,Completed
+ORD50220,2025-12-07,CUST1042,Backpack,Accessories,East,Kolkata,3,1800,950,10.0,Cash,Completed
+ORD50221,2025-10-17,CUST1100,Notebook,Stationery,East,Kolkata,1,80,35,15.0,Credit Card,Pending
+ORD50222,2025-10-03,CUST1001,Backpack,Accessories,East,Bhubaneswar,4,1800,950,0.0,Net Banking,Pending
+ORD50223,2025-06-17,CUST1096,Headphones,Electronics,South,Hyderabad,7,2500,1300,0.0,Debit Card,Completed
+ORD50224,2025-02-25,CUST1111,Mobile,Electronics,West,Pune,5,18000,12500,5.0,Credit Card,Completed
+ORD50225,2025-08-29,CUST1079,Office Chair,Furniture,East,Bhubaneswar,6,6500,4200,5.0,UPI,Completed
+ORD50226,2025-07-22,CUST1022,Office Chair,Furniture,East,Kolkata,7,6500,4200,10.0,Cash,Completed
+ORD50227,2025-06-14,CUST1035,Backpack,Accessories,West,Ahmedabad,5,1800,950,0.0,Cash,Returned
+ORD50228,2025-10-02,CUST1080,Pen Pack,Stationery,South,Hyderabad,7,120,55,5.0,Credit Card,Shipped
+ORD50229,2025-09-27,CUST1048,Printer,Electronics,West,Pune,6,12500,8800,5.0,Net Banking,Cancelled
+ORD50230,2025-09-22,CUST1109,Desk,Furniture,North,Delhi,6,9000,6100,10.0,Debit Card,Shipped
+ORD50231,2025-05-29,CUST1056,Mobile,Electronics,East,Bhubaneswar,3,18000,12500,5.0,Credit Card,Pending
+ORD50232,2025-02-17,CUST1079,Mobile,Electronics,West,Ahmedabad,1,18000,12500,0.0,Cash,Pending
+ORD50233,2025-03-14,CUST1020,Printer,Electronics,North,Chandigarh,7,12500,8800,0.0,Net Banking,Cancelled
+ORD50234,2025-03-04,CUST1016,Water Bottle,Accessories,West,Ahmedabad,2,450,220,20.0,Credit Card,Pending
+ORD50235,2025-09-04,CUST1110,Pen Pack,Stationery,North,Chandigarh,2,120,55,0.0,Cash,Completed
+ORD50236,2025-10-08,CUST1115,Headphones,Electronics,West,Pune,4,2500,1300,10.0,Cash,Pending
+ORD50237,2025-04-27,CUST1087,Pen Pack,Stationery,South,Bengaluru,3,120,55,10.0,Debit Card,Completed
+ORD50238,2025-07-16,CUST1049,Printer,Electronics,South,Bengaluru,5,12500,8800,10.0,Net Banking,Completed
+ORD50239,2025-12-08,CUST1102,Backpack,Accessories,East,Patna,3,1800,950,5.0,Credit Card,Completed
+ORD50240,2025-06-11,CUST1076,Printer,Electronics,West,Ahmedabad,4,12500,8800,15.0,Credit Card,Shipped
+ORD50241,2025-12-04,CUST1038,Water Bottle,Accessories,North,Chandigarh,3,450,220,20.0,Net Banking,Returned
+ORD50242,2025-03-27,CUST1092,Backpack,Accessories,North,Delhi,6,1800,950,20.0,Debit Card,Cancelled
+ORD50243,2025-08-24,CUST1077,Notebook,Stationery,South,Hyderabad,5,80,35,0.0,Credit Card,Pending
+ORD50244,2025-04-15,CUST1027,Headphones,Electronics,South,Chennai,5,2500,1300,5.0,Net Banking,Completed
+ORD50245,2025-01-03,CUST1005,Headphones,Electronics,West,Pune,4,2500,1300,0.0,Debit Card,Completed
+ORD50246,2025-09-13,CUST1093,Pen Pack,Stationery,North,Jaipur,6,120,55,0.0,UPI,Completed
+ORD50247,2025-03-12,CUST1114,Mobile,Electronics,South,Hyderabad,4,18000,12500,20.0,UPI,Completed
+ORD50248,2025-04-16,CUST1118,Office Chair,Furniture,South,Chennai,5,6500,4200,20.0,UPI,Returned
+ORD50249,2025-04-09,CUST1058,Backpack,Accessories,North,Chandigarh,5,1800,950,15.0,Credit Card,Completed
+ORD50250,2025-07-30,CUST1022,Notebook,Stationery,South,Hyderabad,1,80,35,15.0,Debit Card,Cancelled
+ORD50251,2025-09-08,CUST1096,Desk,Furniture,East,Bhubaneswar,2,9000,6100,10.0,UPI,Completed
+ORD50252,2025-02-08,CUST1012,Backpack,Accessories,north,Chandigarh,7,1800,950,0.0,Cash,Shipped
+ORD50253,2025-06-18,CUST1022,Mobile,Electronics,West,Pune,3,18000,12500,0.0,Credit Card,Completed
+ORD50254,2025-04-29,CUST1095,Laptop,Electronics,South,Bengaluru,5,52000,39000,15.0,Net Banking,Completed
+ORD50255,2025-04-28,CUST1029,Backpack,Accessories,West,Ahmedabad,7,1800,950,5.0,Cash,Completed
+ORD50256,2025-04-08,CUST1018,Water Bottle,Accessories,North,Jaipur,4,450,220,0.0,Net Banking,Returned
+ORD50257,2025-07-14,CUST1034,Backpack,Accessories,North,Delhi,3,1800,950,0.0,Debit Card,Completed
+ORD50258,2025-11-07,CUST1093,Laptop,Electronics,North,Delhi,1,52000,39000,0.0,UPI,Shipped
+ORD50259,2025-03-03,CUST1004,Printer,Electronics,east,Kolkata,6,12500,8800,15.0,UPI,Completed
+ORD50260,2025-06-15,CUST1099,Water Bottle,Accessories,South,Hyderabad,6,450,220,10.0,UPI,Shipped
+ORD50261,2025-04-04,CUST1040,Office Chair,Furniture,South,Bengaluru,4,6500,4200,15.0,Credit Card,Pending
+ORD50262,2025-04-23,CUST1045,Desk,Furniture,East,Bhubaneswar,6,9000,6100,15.0,Credit Card,Shipped
+ORD50263,2025-02-13,CUST1092,Notebook,Stationery,North,Delhi,5,80,35,15.0,Credit Card,Returned
+ORD50264,2025-01-23,CUST1048,Mobile,Electronics,North,Chandigarh,2,18000,12500,0.0,Net Banking,Cancelled
+ORD50265,2025-06-13,CUST1111,Water Bottle,Accessories,North,Jaipur,7,450,220,10.0,UPI,Completed
+ORD50266,2025-06-15,CUST1024,Water Bottle,Accessories,West,Pune,7,450,220,20.0,Credit Card,Returned
+ORD50267,2025-09-26,CUST1001,Office Chair,Furniture,East,Bhubaneswar,7,6500,4200,0.0,Cash,Completed
+ORD50268,2025-06-19,CUST1004,Desk,Furniture,South,Chennai,6,9000,6100,5.0,UPI,Pending
+ORD50269,2025-04-05,CUST1035,Backpack,Accessories,East,Bhubaneswar,3,1800,950,5.0,Credit Card,Pending
+ORD50270,2025-02-27,CUST1047,Pen Pack,Stationery,North,Chandigarh,6,120,55,5.0,Credit Card,Shipped
+ORD50271,2025-07-25,CUST1077, MOBILE ,Electronics,East,Patna,2,18000,12500,0.0,Net Banking,Shipped
+ORD50272,2025-08-07,CUST1108,Laptop,Electronics,South,Bengaluru,1,52000,39000,0.0,Cash,Completed
+ORD50273,2025-06-21,CUST1100,Pen Pack,Stationery,North,Jaipur,6,120,55,20.0,Net Banking,Completed
+ORD50274,2025-06-23,CUST1071,Backpack,Accessories,South,Chennai,1,1800,950,5.0,UPI,Completed
+ORD50275,2025-02-06,CUST1050,Printer,Electronics,East,Kolkata,1,12500,8800,0.0,UPI,Returned
+ORD50276,2025-08-26,CUST1104,Office Chair,Furniture,East,Kolkata,2,6500,4200,0.0,Credit Card,Completed
+ORD50277,2025-05-11,CUST1042,Printer,Electronics,South,Hyderabad,2,12500,8800,0.0,Net Banking,Shipped
+ORD50278,2025-01-12,CUST1112,Notebook,Stationery,South,Bengaluru,2,80,35,15.0,UPI,Returned
+ORD50279,2025-08-15,CUST1049,Pen Pack,Stationery,North,Delhi,1,120,55,0.0,UPI,Shipped
+ORD50280,2025-09-10,CUST1064,Water Bottle,Accessories,West,Mumbai,6,450,220,0.0,Net Banking,Cancelled
+ORD50281,2025-04-29,CUST1057,Office Chair,Furniture,North,Chandigarh,2,6500,4200,5.0,UPI,Completed
+ORD50282,2025-10-20,CUST1118,Desk,Furniture,West,Mumbai,6,9000,6100,,Debit Card,Completed
+ORD50283,2025-05-19,CUST1097,Desk,Furniture,South,Chennai,3,9000,6100,20.0,Cash,Returned
+ORD50284,2025-03-21,CUST1024,Desk,Furniture,South,Bengaluru,1,9000,6100,10.0,UPI,Completed
+ORD50285,2025-05-11,CUST1081,Pen Pack,Stationery,West,Pune,1,120,55,10.0,Debit Card,Pending
+ORD50286,2025-10-20,CUST1112,Office Chair,Furniture,West,Ahmedabad,5,6500,4200,5.0,Credit Card,Returned
+ORD50287,2025-07-27,CUST1047,Pen Pack,Stationery,South,Chennai,2,120,55,5.0,Credit Card,Returned
+ORD50288,2025-12-21,CUST1042,Notebook,Stationery,South,Hyderabad,4,80,35,5.0,Credit Card,Completed
+ORD50289,2025-09-21,CUST1117,Desk,Furniture,North,Jaipur,3,9000,6100,0.0,Net Banking,Shipped
+ORD50290,2025-07-14,CUST1031,Headphones,Electronics,West,Pune,4,2500,1300,15.0,Net Banking,Cancelled
+ORD50291,2025-09-02,CUST1120,Backpack,Accessories,West,Mumbai,2,1800,950,10.0,Cash,Completed
+ORD50292,2025-12-03,CUST1070,Backpack,Accessories,West,Ahmedabad,3,1800,950,0.0,UPI,Returned
+ORD50293,2025-07-25,CUST1010,Notebook,Stationery,North,Delhi,7,80,35,15.0,Credit Card,Returned
+ORD50294,2025-03-16,CUST1056,Pen Pack,Stationery,North,Jaipur,6,120,55,0.0,UPI,Shipped
+ORD50295,2025-11-17,CUST1119,Desk,Furniture,West,Pune,7,9000,6100,0.0,Net Banking,Returned
+ORD50296,2025-06-08,CUST1093,Desk,Furniture,North,Delhi,2,9000,6100,15.0,Debit Card,Completed
+ORD50297,2025-12-18,CUST1096,Headphones,Electronics,East,Patna,2,2500,1300,20.0,Net Banking,Completed
+ORD50298,2025-07-31,CUST1045,Mobile,Electronics,West,Mumbai,5,18000,12500,20.0,UPI,Returned
+ORD50299,2025-07-26,CUST1077,Printer,Electronics,West,Ahmedabad,4,12500,8800,5.0,Cash,Completed
+ORD50300,2025-02-16,CUST1051,Notebook,Stationery,West,Mumbai,3,80,35,20.0,UPI,Completed
+ORD50301,2025-04-14,CUST1085,Water Bottle,Accessories,West,Mumbai,2,450,220,20.0,Cash,Completed
+ORD50302,2025-07-04,CUST1056,Water Bottle,Accessories,North,Jaipur,1,450,220,20.0,Cash,Shipped
+ORD50303,2025-05-18,CUST1095,Desk,Furniture,North,Jaipur,5,9000,6100,15.0,UPI,Completed
+ORD50304,2025-12-06,CUST1026,Laptop,Electronics,East,Bhubaneswar,4,52000,39000,20.0,UPI,Shipped
+ORD50305,2025-02-05,CUST1062,Desk,Furniture,North,Chandigarh,4,9000,6100,5.0,UPI,Completed
+ORD50306,2025-03-31,CUST1010,Office Chair,Furniture,North,Jaipur,6,6500,4200,5.0,Cash,Returned
+ORD50307,2025-06-06,CUST1017,Backpack,Accessories,West,Pune,7,1800,950,10.0,Credit Card,Completed
+ORD50308,2025-06-24,CUST1116,Laptop,Electronics,North,Jaipur,4,52000,39000,5.0,UPI,Returned
+ORD50309,2025-11-26,CUST1047,Headphones,Electronics,East,Kolkata,4,2500,1300,0.0,Credit Card,Shipped
+ORD50310,2025-04-14,CUST1008,Backpack,Accessories,West,Mumbai,6,1800,950,20.0,Net Banking,Completed
+ORD50311,2025-12-01,CUST1105,Backpack,Accessories,North,Jaipur,6,1800,950,10.0,Cash,Completed
+ORD50312,2025-03-04,CUST1117,Printer,Electronics,West,Mumbai,4,12500,8800,20.0,Credit Card,Completed
+ORD50313,2025-12-18,CUST1024,Pen Pack,Stationery,North,Delhi,4,120,55,0.0,Cash,Completed
+ORD50314,2025-02-16,CUST1118,Water Bottle,Accessories,North,Jaipur,5,450,220,10.0,Net Banking,Cancelled
+ORD50315,2025-10-18,CUST1037,Printer,Electronics,West,Pune,5,12500,8800,0.0,Credit Card,Returned
+ORD50316,2025-06-09,CUST1085,Desk,Furniture,West,Ahmedabad,7,9000,6100,0.0,Debit Card,Returned
+ORD50317,2025-05-12,CUST1024,Office Chair,Furniture,South,Chennai,7,6500,4200,5.0,UPI,Completed
+ORD50318,2025-09-22,CUST1054,Laptop,Electronics,East,Kolkata,1,52000,39000,10.0,Net Banking,Cancelled
+ORD50319,2025-02-27,CUST1104,Water Bottle,Accessories,East,Kolkata,1,450,220,0.0,Credit Card,Completed
+ORD50320,2025-08-31,CUST1113,Backpack,Accessories,West,Ahmedabad,2,1800,950,5.0,Net Banking,Shipped
+ORD50321,2025-02-26,CUST1112,Laptop,Electronics,North,Delhi,4,52000,39000,0.0,UPI,Completed
+ORD50322,2025-04-06,CUST1065,Mobile,Electronics,North,Jaipur,4,18000,12500,5.0,Cash,Returned
+ORD50323,2025-08-14,CUST1079,Pen Pack,Stationery,North,Chandigarh,4,120,55,15.0,Cash,Returned
+ORD50324,2025-06-22,CUST1028,Backpack,Accessories,North,Jaipur,3,1800,950,0.0,Debit Card,Completed
+ORD50325,2025-10-09,CUST1015,Notebook,Stationery,West,Pune,6,80,35,5.0,Debit Card,Completed
+ORD50326,2025-03-05,CUST1081,Mobile,Electronics,East,Kolkata,3,18000,12500,0.0,Debit Card,Pending
+ORD50327,2025-03-03,CUST1086,Water Bottle,Accessories,North,Chandigarh,6,450,220,15.0,Cash,Returned
+ORD50328,2025-07-13,CUST1063,Mobile,Electronics,West,Mumbai,1,18000,12500,10.0,Debit Card,Shipped
+ORD50329,2025-06-27,CUST1062,Backpack,Accessories,South,Chennai,2,1800,950,20.0,Net Banking,Completed
+ORD50330,2025-03-29,CUST1028,Office Chair,Furniture,West,Ahmedabad,1,6500,4200,15.0,Cash,Pending
+ORD50331,2025-06-21,CUST1060,Notebook,Stationery,North,Chandigarh,5,80,35,20.0,Credit Card,Completed
+ORD50332,2025-09-20,CUST1078,Office Chair,Furniture,East,Patna,1,6500,4200,15.0,Cash,Cancelled
+ORD50333,2025-11-09,CUST1093,Backpack,Accessories,South,Chennai,4,1800,950,10.0,Credit Card,Completed
+ORD50334,2025-12-06,CUST1116,Printer,Electronics,South,Bengaluru,5,12500,8800,15.0,Credit Card,Pending
+ORD50335,2025-07-04,CUST1006,Desk,Furniture,South,Bengaluru,5,9000,6100,15.0,Debit Card,Completed
+ORD50336,2025-05-08,CUST1016,Office Chair,Furniture,East,Bhubaneswar,2,6500,4200,10.0,UPI,Cancelled
+ORD50337,2025-11-23,CUST1088,Printer,Electronics,East,Kolkata,1,12500,8800,15.0,Debit Card,Completed
+ORD50338,2025-04-14,CUST1024,Mobile,Electronics,North,Jaipur,7,18000,12500,15.0,Credit Card,Completed
+ORD50339,2025-10-05,CUST1021,Printer,Electronics,East,Patna,2,12500,8800,20.0,Net Banking,Cancelled
+ORD50340,2025-10-20,CUST1018,Mobile,Electronics,West,Pune,3,18000,12500,15.0,Credit Card,Shipped
+ORD50341,2025-07-20,CUST1100,Headphones,Electronics,South,Bengaluru,3,2500,1300,0.0,UPI,Pending
+ORD50342,2025-08-01,CUST1090,Laptop,Electronics,South,Hyderabad,4,52000,39000,0.0,Net Banking,Cancelled
+ORD50343,2025-03-29,CUST1041,Headphones,Electronics,South,Chennai,4,2500,1300,15.0,UPI,Completed
+ORD50344,2025-09-20,CUST1029,Mobile,Electronics,North,Chandigarh,4,18000,12500,5.0,Cash,Completed
+ORD50345,2025-02-17,CUST1002,Mobile,Electronics,South,Chennai,2,18000,12500,0.0,Cash,Completed
+ORD50346,2025-07-16,CUST1092,Printer,Electronics,West,Mumbai,3,12500,8800,20.0,Net Banking,Completed
+ORD50347,2025-11-13,CUST1075,Printer,Electronics,South,Bengaluru,5,12500,8800,10.0,Debit Card,Completed
+ORD50348,2025-07-04,CUST1095,Notebook,Stationery,South,Chennai,7,80,35,15.0,Debit Card,Returned
+ORD50349,2025-06-24,CUST1057,Pen Pack,Stationery,North,Jaipur,5,120,55,0.0,Debit Card,Pending
+ORD50350,2025-08-23,CUST1101,Office Chair,Furniture,South,Bengaluru,4,6500,4200,15.0,UPI,Shipped
+ORD50351,2025-11-06,CUST1093, PEN PACK ,Stationery,North,Chandigarh,2,120,55,15.0,Cash,Completed
+ORD50352,2025-02-16,CUST1049,Water Bottle,Accessories,North,Chandigarh,7,450,220,0.0,Credit Card,Completed
+ORD50353,2025-05-06,CUST1120,Water Bottle,Accessories,East,Bhubaneswar,5,450,220,20.0,Cash,Shipped
+ORD50354,2025-09-30,CUST1007,Headphones,Electronics,North,Jaipur,2,2500,1300,0.0,Net Banking,Completed
+ORD50355,2025-09-06,CUST1081,Pen Pack,Stationery,South,Hyderabad,1,120,55,20.0,Cash,Completed
+ORD50356,2025-12-03,CUST1110,Mobile,Electronics,North,Chandigarh,6,18000,12500,20.0,UPI,Completed
+ORD50357,2025-03-27,CUST1116,Headphones,Electronics,East,Kolkata,7,2500,1300,15.0,Credit Card,Completed
+ORD50358,2025-12-26,CUST1052,Backpack,Accessories,East,Patna,2,1800,950,0.0,Credit Card,Shipped
+ORD50359,2025-05-19,CUST1089,Pen Pack,Stationery,West,Ahmedabad,5,120,55,15.0,Net Banking,Pending
+ORD50360,2025-05-13,CUST1120,Headphones,Electronics,East,Patna,1,2500,1300,10.0,UPI,Shipped
+ORD50361,2025-10-23,CUST1093,Headphones,Electronics,North,Delhi,7,2500,1300,10.0,UPI,Cancelled
+ORD50362,2025-03-28,CUST1023,Printer,Electronics,South,Hyderabad,6,12500,8800,0.0,UPI,Completed
+ORD50363,2025-11-11,CUST1064,Desk,Furniture,South,,4,9000,6100,5.0,Cash,Cancelled
+ORD50364,2025-08-27,CUST1049,Notebook,Stationery,North,Delhi,7,80,35,0.0,Net Banking,Completed
+ORD50365,2025-10-03,CUST1117,Laptop,Electronics,North,Delhi,7,52000,39000,15.0,Debit Card,Completed
+ORD50366,2025-05-28,,Office Chair,Furniture,North,Delhi,2,6500,4200,0.0,Credit Card,Completed
+ORD50367,2025-10-20,CUST1077,Mobile,Electronics,West,Mumbai,2,18000,12500,20.0,Cash,Shipped
+ORD50368,2025-01-09,CUST1114,Headphones,Electronics,North,Jaipur,2,2500,1300,0.0,Debit Card,Completed
+ORD50369,2025-05-26,CUST1031,Backpack,Accessories,North,Delhi,3,1800,950,20.0,UPI,Pending
+ORD50370,2025-02-28,CUST1026,Mobile,Electronics,West,Pune,5,18000,12500,5.0,Net Banking,Cancelled
+ORD50371,2025-03-25,CUST1063,Notebook,Stationery,West,Mumbai,2,80,35,20.0,Net Banking,Completed
+ORD50372,2025-07-16,CUST1092,Water Bottle,Accessories,East,Bhubaneswar,3,450,220,0.0,UPI,Pending
+ORD50373,2025-09-23,CUST1118,Mobile,Electronics,West,Pune,2,18000,12500,20.0,UPI,Completed
+ORD50374,2025-01-17,CUST1099,Water Bottle,Accessories,North,Delhi,4,450,220,20.0,Cash,Cancelled
+ORD50375,2025-03-28,CUST1038,Notebook,Stationery,South,Chennai,3,80,35,0.0,Cash,Returned
+ORD50376,2025-10-31,CUST1095,Desk,Furniture,East,Patna,5,9000,6100,20.0,,Completed
+ORD50377,2025-09-05,CUST1031,Pen Pack,Stationery,North,Jaipur,6,120,55,15.0,Cash,Completed
+ORD50378,2025-01-03,CUST1087,Mobile,Electronics,South,Bengaluru,6,18000,12500,5.0,Net Banking,Returned
+ORD50379,2025-08-21,CUST1080,Mobile,Electronics,West,Pune,3,18000,12500,5.0,UPI,Completed
+ORD50380,2025-08-13,CUST1106,Backpack,Accessories,North,Delhi,1,1800,950,10.0,Credit Card,Completed
+ORD50381,2025-12-24,CUST1058,Desk,Furniture,West,Ahmedabad,5,9000,6100,5.0,Cash,Pending
+ORD50382,2025-03-27,CUST1073,Printer,Electronics,North,Delhi,6,12500,8800,0.0,Cash,Completed
+ORD50383,2025-03-22,CUST1111,Backpack,Accessories,West,Ahmedabad,7,1800,950,,Credit Card,Shipped
+ORD50384,2025-06-15,CUST1042,Desk,Furniture,East,Patna,4,9000,6100,5.0,Net Banking,Completed
+ORD50385,2025-12-11,CUST1105,Pen Pack,Stationery,North,Delhi,6,120,55,5.0,Credit Card,Completed
+ORD50386,2025-03-23,CUST1090,Pen Pack,Stationery,East,Patna,2,120,55,10.0,Net Banking,Returned
+ORD50387,2025-10-12,CUST1096,Headphones,Electronics,North,Delhi,4,2500,1300,10.0,Cash,Completed
+ORD50388,2025-06-11,CUST1086,Headphones,Electronics,South,Hyderabad,1,2500,1300,5.0,Cash,Returned
+ORD50389,2025-06-23,CUST1015,Printer,Electronics,East,Bhubaneswar,7,12500,8800,10.0,UPI,Completed
+ORD50390,2025-11-02,CUST1098,Notebook,Stationery,South,Hyderabad,2,80,35,0.0,Credit Card,Returned
+ORD50391,2025-12-21,CUST1021, BACKPACK ,Accessories,east,Patna,1,1800,950,0.0,Cash,Completed
+ORD50392,2025-04-17,CUST1026,Backpack,Accessories,West,Mumbai,3,1800,950,15.0,UPI,Completed
+ORD50393,2025-12-28,CUST1011,Mobile,Electronics,North,Delhi,3,18000,12500,0.0,UPI,Completed
+ORD50394,2025-02-01,CUST1093,Mobile,Electronics,East,Kolkata,6,18000,12500,15.0,Cash,Pending
+ORD50395,2025-07-10,CUST1113,Office Chair,Furniture,West,Ahmedabad,3,6500,4200,10.0,Debit Card,Shipped
+ORD50396,2025-01-25,CUST1021,Office Chair,Furniture,East,Bhubaneswar,3,6500,4200,0.0,Cash,Shipped
+ORD50397,2025-03-31,CUST1096,Pen Pack,Stationery,South,Bengaluru,3,120,55,0.0,Cash,Cancelled
+ORD50398,2025-11-18,CUST1010,Printer,Electronics,West,Ahmedabad,5,12500,8800,10.0,Cash,Cancelled
+ORD50399,2025-09-09,CUST1079,Headphones,Electronics,South,Bengaluru,6,2500,1300,0.0,UPI,Shipped
+ORD50400,2025-05-04,CUST1067,Headphones,Electronics,West,Mumbai,4,2500,1300,0.0,Cash,Completed
+ORD50401,2025-02-19,CUST1040,Office Chair,Furniture,East,Patna,2,6500,4200,10.0,Cash,Returned
+ORD50402,2025-10-02,CUST1054,Notebook,Stationery,East,Kolkata,5,80,35,10.0,Debit Card,Completed
+ORD50403,2025-06-10,CUST1100,Office Chair,Furniture,North,Chandigarh,7,6500,4200,0.0,Cash,Completed
+ORD50404,2025-01-14,CUST1092,Headphones,Electronics,West,Ahmedabad,6,2500,1300,5.0,Debit Card,Shipped
+ORD50405,2025-12-05,CUST1112,Desk,Furniture,South,Chennai,1,9000,6100,10.0,Net Banking,Cancelled
+ORD50406,2025-02-13,CUST1009,Desk,Furniture,East,Bhubaneswar,5,9000,6100,20.0,Debit Card,Cancelled
+ORD50407,2025-06-30,CUST1067,Notebook,Stationery,South,Chennai,4,80,35,20.0,Net Banking,Completed
+ORD50408,2025-06-05,CUST1027,Backpack,Accessories,east,Kolkata,4,1800,950,10.0,UPI,Completed
+ORD50409,2025-10-08,CUST1065,Desk,Furniture,North,Chandigarh,5,9000,6100,5.0,Cash,Completed
+ORD50410,2025-02-08,CUST1113,Laptop,Electronics,North,Chandigarh,4,52000,39000,20.0,UPI,Completed
+ORD50411,2025-08-23,CUST1037,Office Chair,Furniture,East,Bhubaneswar,2,6500,4200,0.0,Credit Card,Completed
+ORD50412,2025-12-11,CUST1061,Pen Pack,Stationery,North,Delhi,2,120,55,0.0,Cash,Returned
+ORD50413,2025-03-23,CUST1088,Office Chair,Furniture,West,Mumbai,3,6500,4200,20.0,Credit Card,Cancelled
+ORD50414,2025-10-02,CUST1120,Headphones,Electronics,East,Kolkata,2,2500,1300,10.0,Net Banking,Pending
+ORD50415,2025-11-10,CUST1049,Mobile,Electronics,East,Patna,3,18000,12500,10.0,Credit Card,Cancelled
+ORD50416,2025-03-24,CUST1037,Headphones,Electronics,South,Bengaluru,4,2500,1300,15.0,Debit Card,Cancelled
+ORD50417,2025-11-27,CUST1070,Headphones,Electronics,West,Ahmedabad,4,2500,1300,20.0,Net Banking,Returned
+ORD50418,2025-01-30,CUST1068,Headphones,Electronics,North,Delhi,3,2500,1300,10.0,Debit Card,Shipped
+ORD50419,2025-10-01,CUST1097,Desk,Furniture,East,Bhubaneswar,3,9000,6100,5.0,Debit Card,Pending
+ORD50420,2025-07-14,CUST1103,Printer,Electronics,East,Patna,1,12500,8800,5.0,Debit Card,Completed
+ORD50421,2025-07-22,CUST1022,Laptop,Electronics,North,Delhi,1,52000,39000,15.0,Net Banking,Returned
+ORD50422,2025-11-22,CUST1034,Printer,Electronics,North,Chandigarh,2,12500,8800,0.0,UPI,Pending
+ORD50423,2025-01-08,CUST1003,Laptop,Electronics,North,Chandigarh,7,52000,39000,10.0,UPI,Cancelled
+ORD50424,2025-09-04,CUST1054,Mobile,Electronics,East,Bhubaneswar,5,18000,12500,0.0,UPI,Shipped
+ORD50425,2025-01-05,CUST1066,Office Chair,Furniture,West,Mumbai,5,6500,4200,20.0,Debit Card,Completed
+ORD50426,2025-11-24,CUST1025, BACKPACK ,Accessories,South,Bengaluru,4,1800,950,15.0,Cash,Completed
+ORD50427,2025-12-14,CUST1105,Mobile,Electronics,East,Bhubaneswar,2,18000,12500,10.0,Debit Card,Returned
+ORD50428,2025-09-28,CUST1027,Printer,Electronics,West,Ahmedabad,4,12500,8800,15.0,UPI,Completed
+ORD50429,2025-01-07,CUST1040,Mobile,Electronics,South,Chennai,4,18000,12500,15.0,Debit Card,Completed
+ORD50430,2025-07-10,CUST1098,Notebook,Stationery,North,Delhi,5,80,35,10.0,Cash,Cancelled
+ORD50431,2025-08-09,CUST1084,Laptop,Electronics,North,Delhi,7,52000,39000,5.0,UPI,Pending
+ORD50432,2025-03-01,CUST1050,Laptop,Electronics,West,Mumbai,2,52000,39000,10.0,UPI,Shipped
+ORD50433,2025-03-15,,Mobile,Electronics,West,Ahmedabad,4,18000,12500,20.0,Debit Card,Shipped
+ORD50434,2025-07-05,CUST1002,Laptop,Electronics,South,Bengaluru,7,52000,39000,10.0,Cash,Returned
+ORD50435,2025-12-21,CUST1023,Pen Pack,Stationery,West,Pune,2,120,55,20.0,Cash,Completed
+ORD50436,2025-12-09,CUST1074,Laptop,Electronics,North,Jaipur,6,52000,39000,0.0,Debit Card,Pending
+ORD50437,2025-09-28,CUST1086,Notebook,Stationery,East,Kolkata,4,80,35,0.0,Cash,Pending
+ORD50438,2025-09-21,CUST1062,Pen Pack,Stationery,North,Jaipur,6,120,55,10.0,Credit Card,Shipped
+ORD50439,2025-05-15,CUST1117,Backpack,Accessories,West,Mumbai,1,1800,950,15.0,Credit Card,Completed
+ORD50440,2025-07-10,CUST1089,Headphones,Electronics,East,Kolkata,4,2500,1300,10.0,Credit Card,Returned
+ORD50441,2025-11-07,CUST1095,Backpack,Accessories,West,Mumbai,5,1800,950,5.0,Debit Card,Completed
+ORD50442,2025-02-04,CUST1084,Notebook,Stationery,South,Chennai,7,80,35,0.0,Net Banking,Completed
+ORD50443,2025-09-04,CUST1103,Desk,Furniture,North,Jaipur,4,9000,6100,0.0,Credit Card,Pending
+ORD50444,2025-02-21,CUST1035,Laptop,Electronics,South,Chennai,4,52000,39000,,Credit Card,Cancelled
+ORD50445,2025-11-04,CUST1005,Laptop,Electronics,West,Pune,6,52000,39000,10.0,Net Banking,Completed
+ORD50446,2025-05-09,CUST1107,Backpack,Accessories,South,Bengaluru,5,1800,950,0.0,Debit Card,Completed
+ORD50447,2025-09-08,CUST1016,Headphones,Electronics,North,Delhi,2,2500,1300,0.0,Debit Card,Completed
+ORD50448,2025-09-09,CUST1050,Headphones,Electronics,South,Chennai,1,2500,1300,0.0,Debit Card,Shipped
+ORD50449,2025-08-13,CUST1037,Headphones,Electronics,South,Chennai,3,2500,1300,0.0,Credit Card,Pending
+ORD50450,2025-06-15,CUST1030,Notebook,Stationery,West,Pune,1,80,35,5.0,Debit Card,Completed
+ORD50451,2025-05-18,CUST1102,Printer,Electronics,South,Chennai,6,12500,8800,15.0,Credit Card,Completed
+ORD50452,2025-10-04,CUST1042,Desk,Furniture,North,Chandigarh,1,9000,6100,10.0,Debit Card,Shipped
+ORD50453,2025-12-10,CUST1039,Pen Pack,Stationery,North,Delhi,1,120,55,15.0,Net Banking,Cancelled
+ORD50454,2025-10-08,CUST1095,Notebook,Stationery,North,Jaipur,6,80,35,20.0,Cash,Completed
+ORD50455,2025-01-16,CUST1044,Headphones,Electronics,west,Pune,7,2500,1300,20.0,Net Banking,Cancelled
+ORD50456,2025-02-03,CUST1119,Desk,Furniture,East,Kolkata,2,9000,6100,15.0,UPI,Completed
+ORD50457,2025-04-29,CUST1001,Laptop,Electronics,South,Chennai,1,52000,39000,20.0,UPI,Shipped
+ORD50458,2025-03-17,CUST1007,Backpack,Accessories,South,Bengaluru,4,1800,950,0.0,Net Banking,Completed
+ORD50459,2025-02-03,CUST1066,Backpack,Accessories,South,Chennai,6,1800,950,10.0,UPI,Completed
+ORD50460,2025-12-22,CUST1032,Backpack,Accessories,east,Patna,4,1800,950,20.0,Debit Card,Returned
+ORD50461,2025-04-13,CUST1050,Pen Pack,Stationery,West,Ahmedabad,2,120,55,5.0,Net Banking,Completed
+ORD50462,2025-03-24,CUST1023,Printer,Electronics,South,Bengaluru,4,12500,8800,20.0,Credit Card,Returned
+ORD50463,2025-03-15,CUST1086,Mobile,Electronics,North,Chandigarh,3,18000,12500,5.0,Debit Card,Shipped
+ORD50464,2025-07-04,CUST1043,Mobile,Electronics,East,Bhubaneswar,5,18000,12500,5.0,Credit Card,Completed
+ORD50465,2025-05-12,CUST1013,Printer,Electronics,East,Patna,4,12500,8800,5.0,UPI,Pending
+ORD50466,2025-06-06,CUST1042,Desk,Furniture,South,Bengaluru,2,9000,6100,0.0,UPI,Returned
+ORD50467,2025-03-29,CUST1082,Desk,Furniture,South,Bengaluru,4,9000,6100,0.0,Credit Card,Returned
+ORD50468,2025-03-24,CUST1073,Mobile,Electronics,South,Hyderabad,6,18000,12500,20.0,Cash,Returned
+ORD50469,2025-05-05,CUST1064,Office Chair,Furniture,East,Kolkata,5,6500,4200,20.0,UPI,Shipped
+ORD50470,2025-06-14,CUST1074,Desk,Furniture,West,Pune,4,9000,6100,15.0,UPI,Completed
+ORD50471,2025-01-15,CUST1114,Laptop,Electronics,West,Mumbai,5,52000,39000,0.0,Cash,Completed
+ORD50472,2025-05-09,CUST1034,Headphones,Electronics,South,Hyderabad,2,2500,1300,15.0,UPI,Completed
+ORD50473,2025-05-04,CUST1042,Backpack,Accessories,South,Hyderabad,3,1800,950,5.0,Credit Card,Returned
+ORD50474,2025-04-17,CUST1091,Laptop,Electronics,East,Bhubaneswar,1,52000,39000,0.0,Net Banking,Completed
+ORD50475,2025-07-14,CUST1112,Printer,Electronics,West,Mumbai,1,12500,8800,10.0,UPI,Cancelled
+ORD50476,2025-06-24,CUST1108,Pen Pack,Stationery,North,Delhi,6,120,55,15.0,Debit Card,Cancelled
+ORD50477,2025-04-23,CUST1009,Mobile,Electronics,West,Ahmedabad,5,18000,12500,15.0,Debit Card,Cancelled
+ORD50478,2025-01-14,CUST1012,Laptop,Electronics,West,Mumbai,7,52000,39000,5.0,Cash,Cancelled
+ORD50479,2025-10-19,CUST1097,Mobile,Electronics,North,Jaipur,5,18000,12500,15.0,Debit Card,Cancelled
+ORD50480,2025-12-24,CUST1050,Water Bottle,Accessories,South,Bengaluru,1,450,220,15.0,UPI,Completed
+ORD50481,2025-05-24,CUST1103,Notebook,Stationery,South,Chennai,4,80,35,0.0,UPI,Returned
+ORD50482,2025-12-01,CUST1052,Water Bottle,Accessories,North,Chandigarh,2,450,220,20.0,Credit Card,Returned
+ORD50483,2025-04-04,CUST1045,Pen Pack,Stationery,East,Bhubaneswar,1,120,55,5.0,UPI,Shipped
+ORD50484,2025-07-21,CUST1050,Mobile,Electronics,West,Pune,3,18000,12500,10.0,Net Banking,Shipped
+ORD50485,2025-10-14,CUST1060,Backpack,Accessories,South,Bengaluru,5,1800,950,20.0,Debit Card,Completed
+ORD50486,2025-07-23,CUST1021,Water Bottle,Accessories,North,Delhi,1,450,220,20.0,Net Banking,Shipped
+ORD50487,2025-12-06,CUST1113,Printer,Electronics,East,Kolkata,3,12500,8800,0.0,Credit Card,Completed
+ORD50488,2025-05-03,CUST1072,Desk,Furniture,South,Hyderabad,6,9000,6100,0.0,Net Banking,Completed
+ORD50489,2025-04-05,CUST1009,Laptop,Electronics,North,Jaipur,4,52000,39000,10.0,Credit Card,Completed
+ORD50490,2025-04-05,CUST1023,Mobile,Electronics,South,Hyderabad,7,18000,12500,0.0,Credit Card,Returned
+ORD50491,2025-06-11,CUST1057,Mobile,Electronics,East,Kolkata,3,18000,12500,15.0,Cash,Shipped
+ORD50492,2025-04-25,CUST1105,Mobile,Electronics,East,Kolkata,7,18000,12500,15.0,Debit Card,Shipped
+ORD50493,2025-02-11,CUST1071,Pen Pack,Stationery,West,Ahmedabad,7,120,55,0.0,Cash,Returned
+ORD50494,2025-09-07,CUST1055,Backpack,Accessories,South,Bengaluru,3,1800,950,0.0,Debit Card,Completed
+ORD50495,2025-04-03,CUST1058,Printer,Electronics,North,Chandigarh,4,12500,8800,20.0,Cash,Returned
+ORD50496,2025-02-07,CUST1041,Laptop,Electronics,East,Bhubaneswar,1,52000,39000,0.0,Cash,Pending
+ORD50497,2025-10-01,CUST1049,Office Chair,Furniture,North,Chandigarh,6,6500,4200,20.0,Debit Card,Returned
+ORD50498,2025-11-14,CUST1065,Mobile,Electronics,West,Pune,3,18000,12500,20.0,Credit Card,Completed
+ORD50499,2025-04-03,CUST1080,Water Bottle,Accessories,North,Jaipur,4,450,220,5.0,UPI,Shipped
+ORD50500,2025-05-01,CUST1047,Mobile,Electronics,East,Kolkata,2,18000,12500,0.0,Credit Card,Pending
+ORD50501,2025-05-19,CUST1035,Notebook,Stationery,East,Bhubaneswar,7,80,35,15.0,Credit Card,Completed
+ORD50502,2025-11-29,CUST1096,Backpack,Accessories,South,Chennai,4,1800,950,0.0,UPI,Returned
+ORD50503,2025-12-27,CUST1097,Pen Pack,Stationery,South,Chennai,7,120,55,15.0,UPI,Shipped
+ORD50504,2025-09-15,CUST1091,Laptop,Electronics,South,Hyderabad,4,52000,39000,0.0,Debit Card,Completed
+ORD50505,2025-08-18,CUST1112,Laptop,Electronics,East,Bhubaneswar,6,52000,39000,20.0,Debit Card,Pending
+ORD50506,2025-01-17,CUST1005,Pen Pack,Stationery,East,Kolkata,6,120,55,10.0,Debit Card,Returned
+ORD50507,2025-08-25,CUST1059,Pen Pack,Stationery,North,Jaipur,2,120,55,20.0,UPI,Cancelled
+ORD50508,2025-04-23,CUST1025,Mobile,Electronics,West,Ahmedabad,3,18000,12500,15.0,UPI,Pending
+ORD50509,2025-03-14,CUST1034,Office Chair,Furniture,West,Mumbai,5,6500,4200,15.0,UPI,Completed
+ORD50510,2025-03-20,CUST1037,Backpack,Accessories,North,Jaipur,5,1800,950,10.0,Credit Card,Pending
+ORD50511,2025-01-16,CUST1108,Notebook,Stationery,North,Delhi,1,80,35,15.0,Net Banking,Pending
+ORD50512,2025-03-18,CUST1057,Pen Pack,Stationery,West,Mumbai,7,120,55,0.0,Debit Card,Cancelled
+ORD50513,2025-07-10,CUST1068,Water Bottle,Accessories,south,Chennai,1,450,220,0.0,Credit Card,Cancelled
+ORD50514,2025-10-29,CUST1010,Desk,Furniture,East,Bhubaneswar,7,9000,6100,10.0,Credit Card,Returned
+ORD50515,2025-04-15,CUST1033,Laptop,Electronics,North,Delhi,6,52000,39000,5.0,UPI,Completed
+ORD50516,2025-11-04,CUST1004,Pen Pack,Stationery,West,Ahmedabad,4,120,55,10.0,UPI,Returned
+ORD50517,2025-04-06,CUST1048,Laptop,Electronics,South,Bengaluru,6,52000,39000,0.0,Credit Card,Completed
+ORD50518,2025-06-03,CUST1060,Headphones,Electronics,North,Chandigarh,2,2500,1300,0.0,Debit Card,Pending
+ORD50519,2025-02-20,CUST1089,Mobile,Electronics,South,Chennai,3,18000,12500,15.0,UPI,Completed
+ORD50520,2025-07-22,CUST1069,Notebook,Stationery,North,Jaipur,7,80,35,15.0,UPI,Completed
+ORD50052,2025-01-03,CUST1116,Mobile,Electronics,East,Kolkata,1,18000,12500,15.0,Debit Card,Completed
+ORD50323,2025-08-14,CUST1079,Pen Pack,Stationery,North,Chandigarh,4,120,55,15.0,Cash,Returned
+ORD50419,2025-10-01,CUST1097,Desk,Furniture,East,Bhubaneswar,3,9000,6100,5.0,Debit Card,Pending
+ORD50083,2025-04-09,CUST1096,Pen Pack,Stationery,West,Pune,6,120,55,15.0,Debit Card,Pending
+ORD50507,2025-08-25,CUST1059,Pen Pack,Stationery,North,Jaipur,2,120,55,20.0,UPI,Cancelled
