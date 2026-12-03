@@ -21,9 +21,8 @@ This project focuses on analyzing sales data using Python to identify business i
 
 ## Project Files
 Python scripts for each analysis task are included in this repository.
-## Data Visualizations
-## Data Visualizations
 
+## Data Visualizations
 ### Monthly Revenue Analysis
 ![Monthly Revenue](monthly_revenue.png)
 
