@@ -1,13 +1,48 @@
-# Excel Sales Dashboard
+# Excel Sales Analysis Dashboard
 
 ## Project Overview
-An interactive sales dashboard created using Microsoft Excel.
+This project focuses on analyzing sales data and creating an interactive dashboard using Microsoft Excel.
 
-## Skills Used
-- Data Cleaning
-- Excel Formulas
+The dashboard helps users understand sales performance through KPIs, PivotTables, charts, and interactive slicers.
+
+## Tools Used
+- Microsoft Excel
 - PivotTables
-- Charts
-- KPI Cards
+- PivotCharts
+- Excel Formulas
+- Slicers
+- Data Cleaning
+
+## Project Tasks
+
+1. Data Cleaning
+2. Data Analysis
+3. Excel Formula Calculations
+4. PivotTable Creation
+5. KPI Development
+6. Interactive Dashboard Creation
+
+## Dashboard Features
+
+- Total Sales
+- Profit Analysis
+- Order Analysis
+- Product Analysis
+- Payment Method Analysis
 - Interactive Slicers
-- 
+- Sales Charts
+
+## Skills Demonstrated
+
+- Data Cleaning
+- Data Analysis
+- Data Visualization
+- Dashboard Development
+- Business Insights
+
+## Project File
+
+`Excel_Sales_Data_Dashboard.xlsx`
+
+## Author
+Shyam Sunder
