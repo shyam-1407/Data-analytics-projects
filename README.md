@@ -30,7 +30,7 @@ Python scripts for each analysis task are included in this repository.
 ![Product Revenue](visualizations/visualizations/Product_Revenue.png)
 
 ### Regional Sales Analysis
-![Regional Sales](visualizations/visualizations/Region%20Wise%20Sales.png)
+![Regional Sales](visualizations/visualizations/Region_Wise_Sales.png)
 
 ### Payment Method Analysis
 ![Payment Analysis](visualizations/visualizations/payment_method_analysis.png)
